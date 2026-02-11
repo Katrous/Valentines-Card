@@ -1,0 +1,343 @@
+/* http://meyerweb.com/eric/tools/css/reset/ */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+body {
+    line-height: 1;
+}
+ol, ul {
+    list-style: none;
+}
+blockquote, q {
+    quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+
+html, body {
+    height: 100%;     /* Ensure body fills screen */
+    font-family: "Just Me Again Down Here", cursive;
+    overflow: hidden;
+}
+
+.just-me-again-down-here-regular {
+  font-family: "Just Me Again Down Here", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(
+        135deg,
+        rgba(255,197,236,0.8) 0%,
+        rgba(255,37,127,1) 45%
+    );
+    overflow: hidden;
+    position: relative;
+}
+
+.my_svg {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    opacity: 0.85;
+    pointer-events: none; /* lets clicks go through */
+}
+
+.svg-1 {
+    top: 0%;
+    left: 0%; 
+    width:20%;
+}
+
+.svg-2 {
+    top: 30%;
+    left: 0%;
+    width: 10%;
+}
+
+.svg-3 {
+    top:65%;
+    left: 0%;
+    width: 35%;
+    height: auto;
+}
+
+.svg-4 {
+    top: 0%;
+    left: 60%;
+    width: 20%;
+    height: auto;
+}
+
+.svg-5 {
+    top: 0%;
+    left: 90%;
+    width: 250px;
+    height: auto;
+}
+
+.svg-heart {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+    height: auto;
+}
+
+.svg-6 {
+    top: 30%;
+    left: 93%;
+    width: 10%;
+    height: auto;
+}
+
+.svg-7 {
+    top: 60%;
+    left: 70%;
+    width: 15%;
+    height: auto;
+}
+
+.svg-8 {
+    top: 80%;
+    left: 80%;
+    width: 20%;
+    height: auto;
+}
+
+.message-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 60vw;      /* 60% of viewport width */
+    height: 60vh;     /* 60% of viewport height */
+    
+    background-image: url('heart.svg');
+    background-size: contain;  /* scales SVG while keeping aspect ratio */
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;            /* center content */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.message-card img {
+    max-width: 45%;   /* scale to fit inside the card */
+    max-height: 40%;  /* avoid overflowing */
+    height: auto;
+    display: block;
+    position: relative;
+    top: -2%
+}
+
+.message-card p {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.button-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff69b4;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+@media (max-width: 600px) {
+    .message-card {
+        width: 80vw;
+        height: 50vh;
+    }
+
+    .message-card p {
+        font-size: 1.5rem;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 1800px) {
+    .message-card {
+        width: 90vw;
+        height: 40vh;
+    }
+
+    .message-card img {
+        max-width: 60%;
+        max-height: 30%;
+    }
+
+    .message-card p {
+        font-size: 1.7rem;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 6px 12px;
+    }
+
+    .svg-8 {
+        top: 90%;
+        left: 80%;
+        width: 20%;
+        height: auto;
+    }
+
+    .svg-3 {
+        top: 80%;
+        left: 0%;
+        width: 40%;
+        height: auto;
+    }
+
+    .svg-1 {
+        width: 30%;
+    }
+
+    .svg-2 {
+        width: 20%;
+    }
+
+    .svg-4 {
+        left: 50%;
+        width: 20%;
+    }
+
+    .svg-5 {
+        width: 25%;
+        left: 75%;
+    }
+
+    .svg-6 {
+        left: 85%;
+        width: 15%;
+    }
+
+    .svg-7 {
+        width: 20%;
+        top: 70%;
+    }
+
+    .message-card {
+        width: 80vw;      /* 60% of viewport width */
+        height: 60vh;     /* 60% of viewport height */
+    }
+}
+
+@media (max-width: 1000px) {
+    .svg-8 {
+        width: 30%;
+    }
+
+    .svg-3 {
+        width: 50%;
+        top: 85%;
+    }
+
+    .svg-1 {
+        width: 40%;
+    }
+
+    .svg-2 {
+        width: 20%;
+    }
+
+    .svg-4 {
+        left: 50%;
+        width: 30%;
+    }
+
+    .svg-5 {
+        width: 25%;
+        left: 75%;
+    }
+
+    .svg-6 {
+        left: 85%;
+        width: 15%;
+    }
+
+    .svg-7 {
+        width: 20%;
+    }
+}
+
+@media (max-width: 600px) {
+    .svg-8 {
+        width: 60%;
+        top: 90%
+    }
+
+    .svg-3 {
+        top: 90%;
+        width: 60%;
+    }
+
+    .svg-7 {
+        width: 40%;
+    }
+
+    .message-card {
+        width: 95vw;      /* 60% of viewport width */
+        height: 50vh;     /* 60% of viewport height */
+    }
+
+    .message-card img {
+        max-width: 45%;   /* scale to fit inside the card */
+        max-height: 30%;  /* avoid overflowing */
+        top: 1%;
+    }
+}
